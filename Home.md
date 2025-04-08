@@ -11,16 +11,18 @@ The system includes components like JupyterHub for user management, individual J
 ## Navigation
 
 Use the links below to explore the documentation:
-
-* **[[System Architecture]]**: Understand the components and how they connect.
-* **[[Installation and Setup]]**: Guides for setting up JELAI for production or development.
-* **[[Configuration]]**: Details on configuring JupyterHub, the middleware, models, and pedagogical settings.
 * **Tutorials**
     * **[[Tutorial: Running the Dev Environment & Modifying the Tutor Prompt]]**: A guide for new users to run the local development setup.
     * _(More tutorials coming soon!)_
-* **[[Development Guide]]**: Information for developers contributing to JELAI.
-* **[[Contributing Guidelines]]**: How to contribute to the project.
-* **[[FAQ]]**: Frequently Asked Questions.
+
+For now, most information is in the [README](https://github.com/mvallet91/JELAI/blob/main/README.md). There you can find:
+
+* **System Architecture**: Understand the components and how they connect.
+* **Installation and Setup**: Guides for setting up JELAI for production or development.
+* **Configuration**: Details on configuring JupyterHub, the middleware, models, and pedagogical settings.
+* **Development Guide**: Information for developers contributing to JELAI.
+* **Contributing Guidelines**: How to contribute to the project.
+* **FAQ**: Frequently Asked Questions.
 
 ---
 
