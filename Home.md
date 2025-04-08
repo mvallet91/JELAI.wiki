@@ -24,4 +24,4 @@ Use the links below to explore the documentation:
 
 ---
 
-* **[[Main Code Repository]]**: Link back to the primary code repository on GitHub. _(You'll need to replace this with the actual link)_
+* **[Main Code Repository](https://github.com/mvallet91/JELAI)**: Link back to the primary code repository on GitHub. 
