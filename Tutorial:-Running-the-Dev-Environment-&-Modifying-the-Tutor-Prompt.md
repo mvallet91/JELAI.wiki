@@ -42,10 +42,11 @@ This setup lets you experiment with the system, including changing how the AI tu
 
 * Open a terminal or command prompt on your computer.
 * Navigate to where you want to store the project (e.g., your Documents folder). Use the `cd` command (e.g., `cd Documents`).
-* Clone the repository:
+* Clone the repository, change to the `individual` branch (that's the one we need for this Tutorial) and then go to the JELAI directory:
     ```bash
     git clone https://github.com/mvallet91/JELAI.git
-    cd JELAI # Or whatever the repository folder is named
+    git checkout individual
+    cd JELAI 
     ```
     *You should now be inside the main `JELAI` project folder in your terminal.*
 
