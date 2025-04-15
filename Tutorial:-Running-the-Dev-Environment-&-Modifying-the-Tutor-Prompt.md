@@ -77,12 +77,12 @@ This setup lets you experiment with the system, including changing how the AI tu
 * In your terminal, make sure you are still in the main project directory (`JELAI`).
 * Use this command to build the necessary components using the development configuration file:
     ```bash
-    docker compose -f jupyterhub-docker/docker-compose-dev.yml build
+    docker compose -f docker-compose-dev.yml build
     ```
     * This might take a few minutes the first time as it downloads and sets things up.
 * Once the build is complete, start the environment:
     ```bash
-    docker compose -f jupyterhub-docker/docker-compose-dev.yml up -d
+    docker compose -f docker-compose-dev.yml up -d
     ```
     * The `-d` runs it in the background. You should see messages indicating services like `middleware-dev` and `notebook-dev` are starting or running.
 
